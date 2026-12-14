@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Student Dashboard | AU SmartBike</title>
+
+    <!-- Shared CSS -->
+    <link rel="stylesheet" href="../css/tokens.css">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/components.css">
+</head>
+
+<body class="dashboard-page">
+
+    <div class="app-shell">
+
+        <!-- Shared Header -->
+        <header class="app-header">
+
+            <div class="brand">
+                <span class="brand-logo">AU</span>
+                <span>SmartBike</span>
+            </div>
+
+        </header>
+
+        <!-- Main Content -->
+        <main class="page-content">
+
+            <!-- Page Heading -->
+            <div class="page-heading">
+
+                <h1>Ready to ride, Alex?</h1>
+
+                <p class="page-description">
+                    A better way around campus.
+                </p>
+
+            </div>
+
+            <!-- Campus Map -->
+            <section class="campus-map">
+
+                <svg viewBox="0 0 340 234"
+                     role="img"
+                     aria-label="Illustrative AU campus map">
+
+                    <!-- Map Background -->
+                    <rect width="340" height="234"
+                          fill="#E4EDE7"/>
+
+                    <!-- Roads -->
+                    <g stroke="#FFFFFF"
+                       stroke-width="15"
+                       fill="none">
+
+                        <path d="M116 10 L162 224"/>
+                        <path d="M232 5 L241 224"/>
+                        <path d="M10 126 L330 73"/>
+                        <path d="M7 179 L330 144"/>
+
+                    </g>
+
+                    <!-- Campus Buildings -->
+                    <g fill="#CADDD0">
+
+                        <rect x="30" y="25"
+                              width="69" height="46"
+                              rx="9"/>
+
+                        <rect x="225" y="17"
+                              width="78" height="27"
+                              rx="9"/>
+
+                        <rect x="19" y="97"
+                              width="87" height="27"
+                              rx="9"/>
+
+                        <rect x="187" y="165"
+                              width="94" height="41"
+                              rx="9"/>
+
+                    </g>
+
+                    <!-- Building Names -->
+                    <g fill="#71817D"
+                       font-size="9"
+                       font-weight="bold"
+                       text-anchor="middle">
+
+                        <text x="64" y="51">
+                            CL Building
+                        </text>
+
+                        <text x="264" y="34">
+                            AU MALL
+                        </text>
+
+                        <text x="62" y="114">
+                            DORMITORY
+                        </text>
+
+                        <text x="234" y="188">
+                            SPORTS CENTER
+                        </text>
+
+                    </g>
+
+                    <!-- Student Location -->
+                    <circle cx="132" cy="136"
+                            r="15" fill="white"/>
+
+                    <circle cx="132" cy="136"
+                            r="11" fill="#168B61"/>
+
+                    <!-- Nearby Bikes -->
+                    <rect x="152" y="59"
+                          width="125" height="33"
+                          rx="17" fill="#10283F"/>
+
+                    <circle cx="170" cy="75"
+                            r="4" fill="white"/>
+
+                    <text x="180" y="79"
+                          font-size="10.5"
+                          font-weight="bold"
+                          fill="white">
+
+                        12 bikes nearby
+
+                    </text>
+
+                    <!-- Map Caption -->
+                    <text x="170" y="222"
+                          font-size="9"
+                          text-anchor="middle"
+                          fill="#71817D">
+
+                        Campus map · illustrative
+
+                    </text>
+
+                </svg>
+
+            </section>
+
+            <!-- Nearest Station Heading -->
+            <div class="station-heading">
+
+                <h2>Nearest station</h2>
+
+                <span class="view-all">
+                    View all
+                </span>
+
+            </div>
+
+            <!-- Nearest Station Card -->
+            <section class="station-card">
+
+                <h3>Dormitory</h3>
+
+                <p class="station-distance">
+                    2 min walk · 150 m away
+                </p>
+
+                <span class="status-pill">
+                    12 bikes available
+                </span>
+
+            </section>
+
+            <!-- Scan QR Button -->
+            <a href="scan.html" class="scan-button">
+                Scan QR to ride
+            </a>
+
+        </main>
+
+        <!-- Shared Bottom Navigation -->
+        <nav class="bottom-nav"
+             aria-label="Main navigation">
+
+            <a href="dashboard.html"
+               class="active"
+               aria-current="page">
+                Home
+            </a>
+
+            <a href="history.html">
+                My rides
+            </a>
+
+            <a href="wallet.html">
+                Wallet
+            </a>
+
+            <a href="profile.html">
+                Profile
+            </a>
+
+        </nav>
+
+    </div>
+
+</body>
+
+</html>

@@ -225,105 +225,600 @@ button:disabled { opacity: .55; cursor: not-allowed; }
 @media(max-width:380px){.theme-option{flex-direction:column}.bottom-nav a{min-width:48px}}
 
 
-/*----------------------------------------------------------------------------
-/*scan.html for scaner/* */
+/* =====================================
+   STUDENT RENTAL PAGE
+===================================== */
 
-.scanner-frame{
+
+/* Bicycle Photo Frame */
+
+.rental-page .bike-photo-frame {
+    width: 100%;
+    aspect-ratio: 1.92;
+    background-color: var(--primary-soft);
+    border-radius: 20px;
+    margin-bottom: 20px;
+
     display: flex;
     justify-content: center;
     align-items: center;
+}
+
+.rental-page .bike-illustration {
+    width: 62%;
+    max-width: 280px;
+    height: auto;
+    color: var(--primary);
+}
+
+
+/* Bike Information Frame */
+
+.rental-page .bike-info-frame {
     width: 100%;
-    max-width: 300px;
-    aspect-ratio: 1 / 1;
-    margin: 20px auto;
-    align-self: center;
-    box-sizing: border-box;
-    background-color: var(--dark-navy);
-    border-radius: 10px;
+    padding: 20px;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    margin-bottom: 20px;
 }
 
-.scan-guide {
-    position: relative;
-    width: 180px;
-    height: 180px;
+.rental-page .bike-info-frame h2 {
+    font-size: 24px;
+    color: var(--text);
+    margin: 0 0 8px;
 }
 
-.corner {
-    position: absolute;
-    width: 30px;
-    height: 30px;
-    border: 4px solid var(--scanner-accent);
-}
-
-.top-left {
-    top: 0;
-    left: 0;
-    border-right: none;
-    border-bottom: none;
-}
-
-.top-right {
-    top: 0;
-    right: 0;
-    border-left: none;
-    border-bottom: none;
-}
-
-.bottom-left {
-    bottom: 0;
-    left: 0;
-    border-top: none;
-    border-right: none;
-}
-
-.bottom-right {
-    bottom: 0;
-    right: 0;
-    border-top: none;
-    border-left: none;
-}
-
-.txtcannotscan {
-    font-size: 16px;
-    font-weight: 600;
-    margin-bottom: 6px;
-    text-align: center;
-}
-
-.txtenterbikeID {
+.rental-page .bike-description {
     font-size: 14px;
     color: var(--muted);
-    margin-top: 0;
+    margin: 0 0 16px;
+}
+
+
+/* Status and Rental Rate */
+
+.rental-page .bike-detail-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    font-size: 14px;
+}
+
+.rental-page .bike-detail-row span {
+    color: var(--muted);
+}
+
+.rental-page .bike-status {
+    color: var(--primary);
+    font-size: 14px;
+    text-align: right;
+}
+
+.rental-page .bike-rate {
+    color: var(--text);
+    font-size: 16px;
+    text-align: right;
+}
+
+
+/* Reminder Frame */
+
+.rental-page .reminder-frame {
+    width: 100%;
+    padding: 18px;
+    background-color: var(--primary-soft);
+    border-radius: 14px;
+    margin-bottom: 24px;
+}
+
+.rental-page .reminder-frame h3 {
+    font-size: 15px;
+    color: var(--primary);
+    margin: 0 0 10px;
+}
+
+.rental-page .reminder-frame p {
+    font-size: 14px;
+    color: var(--text);
+    line-height: 1.5;
+    margin: 0;
+}
+
+
+/* Unlock Button */
+
+.rental-page .unlock-button {
+    display: block;
+    width: 100%;
+    min-height: 50px;
+    padding: 12px;
+
+    background-color: #168B61;
+    color: #FFFFFF;
+
+    border: none;
+    border-radius: 10px;
+
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.rental-page .unlock-button:hover {
+    background-color: #10734F;
+}
+
+
+/* Rental Note */
+
+.rental-page .rental-note {
+    font-size: 13px;
+    color: var(--muted);
+    text-align: center;
+    line-height: 1.5;
+    margin: 16px 0 22px;
+}
+
+
+/* Report Issue Link */
+
+.rental-page .report-link {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.rental-page .report-link:hover {
+    text-decoration: underline;
+}
+
+
+/* =====================================
+   STUDENT DASHBOARD PAGE
+===================================== */
+
+
+/* Page Heading */
+
+.dashboard-page .page-heading h1 {
+    margin-bottom: 10px;
+}
+
+.dashboard-page .page-description {
+    margin-bottom: 26px;
+}
+
+
+/* =====================================
+   CAMPUS MAP
+===================================== */
+
+.dashboard-page .campus-map {
+    width: 100%;
+    background-color: #E4EDE7;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 24px;
+}
+
+.dashboard-page .campus-map svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+
+/* =====================================
+   NEAREST STATION HEADING
+===================================== */
+
+.dashboard-page .station-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+
+    margin-bottom: 16px;
+}
+
+.dashboard-page .station-heading h2 {
+    font-size: 20px;
+    color: var(--text);
+    margin: 0;
+}
+
+.dashboard-page .view-all {
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+/* =====================================
+   NEAREST STATION CARD
+===================================== */
+
+.dashboard-page .station-card {
+    width: 100%;
+    min-height: 180px;
+    padding: 20px;
+
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+
+    margin-bottom: 36px;
+}
+
+.dashboard-page .station-card h3 {
+    font-size: 20px;
+    color: var(--text);
+    margin: 0 0 10px;
+}
+
+.dashboard-page .station-distance {
+    font-size: 14px;
+    color: var(--muted);
+    margin: 0 0 14px;
+}
+
+.dashboard-page .station-card .status-pill {
+    font-size: 12px;
+    padding: 8px 12px;
+}
+
+
+/* =====================================
+   SCAN QR BUTTON
+===================================== */
+
+.dashboard-page .scan-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    min-height: 50px;
+    padding: 14px;
+
+    background-color: #168B61;
+    color: #FFFFFF;
+
+    border-radius: 12px;
+
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    text-align: center;
+
+    cursor: pointer;
+}
+
+.dashboard-page .scan-button:hover {
+    background-color: #10734F;
+}
+
+
+/* =====================================
+   DASHBOARD BOTTOM NAVIGATION
+===================================== */
+
+.dashboard-page .bottom-nav {
+    min-height: 70px;
+}
+
+.dashboard-page .bottom-nav a {
+    flex: 1;
     text-align: center;
 }
 
-.btn-primary {
-    width: 100%;
-    height: 50px;
-    color: white;
-    border: none;
-    border-radius: var(--radius-sm);
-    cursor: pointer;
-    background-color: var(--primary);
-    font-family: inherit;
-    font-size: 16px;
-    font-weight: 600;
-    transition: background-color 0.2s ease;
-    
-    
+
+/* =====================================
+   MOBILE RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 480px) {
+
+    .dashboard-page .station-card {
+        padding: 16px;
+    }
+
+    .dashboard-page .station-heading h2 {
+        font-size: 18px;
+    }
+
+    .dashboard-page .bottom-nav a {
+        font-size: 12px;
+        min-width: 0;
+    }
+
 }
 
-.btn-primary:hover {
-    background-color: var(--primary-hover);
+
+/* =====================================
+   STUDENT TOP-UP PAGE
+===================================== */
+
+
+/* Page Heading */
+
+.topup-page .page-heading h1 {
+    margin-bottom: 10px;
 }
-.form-input {
+
+.topup-page .page-description {
+    margin-bottom: 30px;
+}
+
+
+/* =====================================
+   PAYMENT QR FRAME
+===================================== */
+
+.topup-page .payment-qr-frame {
     width: 100%;
-    min-height: 48px;
-    padding: 12px 16px;
-    border: 1px solid var(--border-color);
-    border-radius: var(--radius-sm);
-    background-color: var(--border);
+    padding: 28px 24px 20px;
+
+    background-color: #10283F;
+    border-radius: 22px;
+
+    margin-bottom: 60px;
+    box-sizing: border-box;
+}
+
+
+/* QR Area */
+
+.topup-page .payment-qr-area {
+    position: relative;
+
+    width: 100%;
+    max-width: 320px;
+    aspect-ratio: 1.1;
+
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* =====================================
+   SCANNER CORNERS
+===================================== */
+
+.topup-page .qr-corner {
+    position: absolute;
+
+    width: 32px;
+    height: 32px;
+
+    border-color: #65D9AD;
+    border-style: solid;
+    border-width: 0;
+}
+
+.topup-page .top-left {
+    top: 12px;
+    left: 12px;
+
+    border-top-width: 4px;
+    border-left-width: 4px;
+}
+
+.topup-page .top-right {
+    top: 12px;
+    right: 12px;
+
+    border-top-width: 4px;
+    border-right-width: 4px;
+}
+
+.topup-page .bottom-left {
+    bottom: 12px;
+    left: 12px;
+
+    border-bottom-width: 4px;
+    border-left-width: 4px;
+}
+
+.topup-page .bottom-right {
+    bottom: 12px;
+    right: 12px;
+
+    border-bottom-width: 4px;
+    border-right-width: 4px;
+}
+
+
+/* =====================================
+   BANK QR PLACEHOLDER
+===================================== */
+
+.topup-page .bank-qr {
+    width: 62%;
+    aspect-ratio: 1;
+
+    background-color: #F5F8F6;
+    border-radius: 12px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #10283F;
+    font-size: 16px;
+}
+
+
+/* Green Scanner Line */
+
+.topup-page .payment-scan-line {
+    position: absolute;
+
+    top: 50%;
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background-color: #65D9AD;
+
+    pointer-events: none;
+}
+
+
+/* QR Instruction */
+
+.topup-page .qr-instruction {
+    color: #FFFFFF;
+    font-size: 13px;
+    text-align: center;
+
+    margin: 16px 0 0;
+}
+
+
+/* =====================================
+   RECEIPT UPLOAD
+===================================== */
+
+.topup-page .receipt-upload {
+    position: relative;
+    width: 100%;
+    margin-bottom: 36px;
+}
+
+
+/* Visually Hide Default File Input */
+
+.topup-page .receipt-input {
+    position: absolute;
+
+    width: 1px;
+    height: 1px;
+
+    opacity: 0;
+    overflow: hidden;
+}
+
+
+/* Custom Upload Frame */
+
+.topup-page .receipt-label {
+    width: 100%;
+    min-height: 64px;
+    padding: 12px;
+
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+
+    color: var(--text);
+    font-size: 16px;
+
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.topup-page .receipt-label svg {
+    width: 24px;
+    height: 24px;
+}
+
+.topup-page .receipt-label:hover {
+    background-color: var(--primary-soft);
+}
+
+.topup-page .receipt-input:focus-visible + .receipt-label {
+    outline: 2px solid var(--primary);
+    outline-offset: 3px;
+}
+
+
+/* =====================================
+   SUBMIT BUTTON
+===================================== */
+
+.topup-page .topup-submit-button {
+    display: block;
+
+    width: 100%;
+    min-height: 50px;
+    padding: 14px;
+
+    background-color: #168B61;
+    color: #FFFFFF;
+
+    border: none;
+    border-radius: 12px;
+
     font-family: inherit;
-    font-size: 15px;
-    margin-bottom: 16px;
+    font-size: 16px;
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+.topup-page .topup-submit-button:hover {
+    background-color: #10734F;
+}
+
+
+/* =====================================
+   BACK TO HOME LINK
+===================================== */
+
+.topup-page .topup-home-link {
+    display: block;
+
+    text-align: center;
+    text-decoration: none;
+
+    color: var(--primary);
+    font-size: 14px;
+    font-weight: 700;
+
+    margin-top: 50px;
+}
+
+.topup-page .topup-home-link:hover {
+    text-decoration: underline;
+}
+
+
+/* =====================================
+   MOBILE RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 480px) {
+
+    .topup-page .payment-qr-frame {
+        padding: 20px 18px;
+        margin-bottom: 48px;
+    }
+
+    .topup-page .qr-corner {
+        width: 28px;
+        height: 28px;
+    }
+
+    .topup-page .topup-home-link {
+        margin-top: 40px;
+    }
+
 }
